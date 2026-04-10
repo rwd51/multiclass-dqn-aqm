@@ -1,0 +1,31 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.Python
+
+# macOS
+.DS_Store
+.AppleDouble
+
+# ns-3 build artifacts
+*.o
+*.a
+*.so
+build/
+
+# Trained model files (large binaries)
+dqnMC*Estimator*
+
+# LaTeX build artifacts
+report/*.aux
+report/*.log
+report/*.out
+report/*.toc
+report/*.fls
+report/*.fdb_latexmk
+report/*.synctex.gz
+
+# Jupyter
+.ipynb_checkpoints/
